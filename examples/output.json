@@ -1,0 +1,10 @@
+{
+  "unknown_references": [],
+  "cycle_or_dependent_rules": [],
+  "valid": true,
+  "topological_order": [
+    "registration",
+    "insurance",
+    "bid"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "rules": [
+    {
+      "id": "registration",
+      "requires": []
+    },
+    {
+      "id": "insurance",
+      "requires": [
+        "registration"
+      ]
+    },
+    {
+      "id": "bid",
+      "requires": [
+        "insurance"
+      ]
+    }
+  ]
+}
